@@ -14,10 +14,10 @@ const dependencies = require('./latest-versions/package.json')['dependencies'];
 exports.latestVersions = {
     ...dependencies,
     // As Angular CLI works with same minor versions of Angular Framework, a tilde match for the current
-    Angular: '^22.3.0-next.0',
-    NgPackagr: '^22.3.0-next.0',
-    DevkitBuildAngular: '^22.4.0-next.0+sha-b142c4c',
-    AngularBuild: '^22.4.0-next.0+sha-b142c4c',
-    AngularSSR: '^22.4.0-next.0+sha-b142c4c',
+    Angular: '^22.4.0-next.0',
+    NgPackagr: '^22.4.0-next.0',
+    DevkitBuildAngular: '^22.4.0-next.0+sha-8f73db6',
+    AngularBuild: '^22.4.0-next.0+sha-8f73db6',
+    AngularSSR: '^22.4.0-next.0+sha-8f73db6',
 };
 //# sourceMappingURL=latest-versions.js.map
