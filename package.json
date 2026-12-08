@@ -1,6 +1,6 @@
 {
   "name": "@schematics/angular",
-  "version": "22.3.0+sha-acb42de",
+  "version": "22.3.0+sha-e34b2ad",
   "description": "Schematics specific to Angular",
   "homepage": "https://github.com/angular/angular-cli",
   "keywords": [
@@ -22,8 +22,8 @@
   },
   "schematics": "./collection.json",
   "dependencies": {
-    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#acb42de",
-    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#acb42de",
+    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#e34b2ad",
+    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#e34b2ad",
     "jsonc-parser": "3.3.1",
     "oxc-parser": "0.158.0",
     "typescript": "6.0.3"
