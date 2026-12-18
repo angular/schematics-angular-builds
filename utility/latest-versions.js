@@ -16,8 +16,8 @@ exports.latestVersions = {
     // As Angular CLI works with same minor versions of Angular Framework, a tilde match for the current
     Angular: '^22.4.0-next.0',
     NgPackagr: '^22.4.0-next.0',
-    DevkitBuildAngular: '^22.4.0-next.1+sha-1dce08e',
-    AngularBuild: '^22.4.0-next.1+sha-1dce08e',
-    AngularSSR: '^22.4.0-next.1+sha-1dce08e',
+    DevkitBuildAngular: '^22.4.0-next.1+sha-655425f',
+    AngularBuild: '^22.4.0-next.1+sha-655425f',
+    AngularSSR: '^22.4.0-next.1+sha-655425f',
 };
 //# sourceMappingURL=latest-versions.js.map
